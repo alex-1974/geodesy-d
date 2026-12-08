@@ -99,9 +99,9 @@ EOF
 cd "$TMP"
 
 echo "=== DEBUG CONSUMER ==="
-dub run --compiler="$DC" --build=debug --force
+"${DUB:-dub}" run --compiler="$DC" --build=debug --force
 
 echo "=== RELEASE CONSUMER ==="
-dub run --compiler="$DC" --build=release --force
+"${DUB:-dub}" run --compiler="$DC" --build=release --force
 
 echo "RESULT: EXTERNAL RELEASE CONSUMER PASS"

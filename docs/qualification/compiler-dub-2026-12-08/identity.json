@@ -1,0 +1,72 @@
+{
+  "base": "003fd5d428b5595f01463f875e0efb505513a9c6",
+  "dub": "DUB version 1.40.0, built on Mar 31 2025",
+  "source_sha256": {
+    "source/geodesy/angle.d": "a86511bb653b6b51b5758f143216b868e4b056452199dc0183d7a20942887a0f",
+    "source/geodesy/conversion.d": "c4fedfbb7020505344dceaccd373d9d157bb7702344560887988f8023707259a",
+    "source/geodesy/ellipsoid.d": "044f268168203e7575f3448b74c6e9c73ff0e030fe7d691722716bca9979a8c0",
+    "source/geodesy/epoch.d": "1124b0e2c1c610c84739ee3716294433ef005a1fb912cd57928af750f80fb360",
+    "source/geodesy/errors.d": "abca02be8210afd392ca1eda0e313b779fe8bdfabcf8257d69efe5b2a03f8e6d",
+    "source/geodesy/geocentric.d": "5a0f26aee1aa613cbd4f969b5dc2391e4d075445480981d8a64bbc1fc1a673bf",
+    "source/geodesy/geodesic.d": "226c89f6f75a98e767b0a7950f21ef0b01ed196d885b2c3ff9f707f8ad68365a",
+    "source/geodesy/geodesic_intersection.d": "1815da2e1e02b2ecc2ac6871580cd763d1d398973453d07c65bfe1f32d844e35",
+    "source/geodesy/geodesic_nearest.d": "9f68159af09c00cb2058489e0efeae37ec8890ea44881f7f52fc9511dca3ac35",
+    "source/geodesy/geodesic_polygon.d": "f15982e27ec51af590e5ded0d2fd506be3c4ecb48219bed3dc27fb7a5340a243",
+    "source/geodesy/geodetic.d": "735f14725e02cf0392b5d5509d90e6a6261e5f5ff449469c577910456b396f74",
+    "source/geodesy/geographic.d": "a322808fbb14d47140a5f16fb5f249fb5c4206617ce47a0a7c16e4e07c842faa",
+    "source/geodesy/internal/geodesic_area.d": "8cea61c0fa7705a9df361f5c110496890b8d01477dea8630f3d5367c3a9df8d5",
+    "source/geodesy/internal/geodesic_area_series.d": "d39e227f936020514fcd063dd90484148a746e7c7aa46c601b3b3852b63ed99c",
+    "source/geodesy/internal/geodesic_inverse_dispatch.d": "be82e26b85bd574d946fca4c5ea29c14d69cf217cacaddad3ef9f37c8e4619d6",
+    "source/geodesy/internal/geodesic_inverse_solver.d": "6292f38eb0ca332acc4113c763640dac14d668d6b47be802539c09195a295b66",
+    "source/geodesy/internal/geodesic_inverse_start.d": "7955f4dcdaf16e56106df0bff0058dc45313746c16e8cbb222fa0c878e542912",
+    "source/geodesy/internal/geodesic_lambda12.d": "e4d0882aa6b5b55d3437333991a0648df92505c6cdf80163ae8775732f321c9a",
+    "source/geodesy/internal/geodesic_lengths.d": "c163cbde7fc7645c7151c524a889cbd36e11a1d25ea11aa81813d2744554791c",
+    "source/geodesy/internal/geodesic_series.d": "39a0b55daee2a089ae6ea2603a9b5971a65e2b524fb8b054bb5eb8c9eed4d619",
+    "source/geodesy/internal/hypot_compat.d": "53228f0ddb9f620f0bde20a19d688493c0968560d0b38eaf67c7a50b9777ce36",
+    "source/geodesy/package.d": "b1f63eeb0fa435c0fc5f11242b38628e3165d890868cc9bd80c46bd54a3f7fb5",
+    "source/geodesy/projected.d": "f642996953bcc4023df2198d6ef5e255d175e17c76305c586e0cab1879818221",
+    "source/geodesy/projection/equal_earth.d": "9b527239d29cf4fe9ea1d3f0552802592123258ee6447ce977995e14cb1660d8",
+    "source/geodesy/projection/factors.d": "745b1d7ad8bcc2fbe71573333700a644799c760d8e50553b4882d2c92a455b6f",
+    "source/geodesy/projection/internal/equal_earth_kernel.d": "68261ff89210ea52815ab7787eb49064eb3fa58055655cc09deee42dabc3f98b",
+    "source/geodesy/projection/lambert_azimuthal_equal_area.d": "38d641d7e7e8e9063b1335bfc1873bca1b5ba55c328718abb345b579902d3f25",
+    "source/geodesy/projection/lambert_conformal_conic.d": "7508be516c8f24a3042be96f6a2eb93418ec0e4f3f613ff3d1c1509df9a4cc61",
+    "source/geodesy/projection/polar_stereographic.d": "a0fb80b3500a4aefdd874033920450225c1fe3ccbd14cf4c0154fc4fb84dc18a",
+    "source/geodesy/projection/pseudo_mercator.d": "ed60baf316b43f1901fb66e65604010121ff690beb8744dffc8d4f1c5261cb4a",
+    "source/geodesy/projection/transverse_mercator.d": "c12009c4983028abc7105a6182b3cd02720b71254dacb7fe8b6fffaf5d97034d",
+    "source/geodesy/projection/ups.d": "605ac25e9ee5c8ee3c910de05e51f6c3cd773e439b8893943ce6ee7d3363d96f",
+    "source/geodesy/projection/utm.d": "7f4b6f98dad298693ad8e2947ac834d1ae80e3ffd15d0640e058cc0455efccb4",
+    "source/geodesy/rhumb.d": "602e03a0665761fb55c672aa4867a19689b1fe2f82fb3207effad8dcba04f3ce",
+    "source/geodesy/scalar.d": "e7ef523c8bf513a3b69c62f45a2a7d493fc18c9f1f42c2f74f7797fa80cab663",
+    "source/geodesy/topocentric.d": "bcf6632e1b0229dc54442d071cce3a5158820ef0216181cfbb1e97cd5c798d61",
+    "source/geodesy/transform/dynamic_helmert.d": "b2db32589796f50e51c9c660dbc37933a84cb6a5b805402e293aebabbc5e8ca4",
+    "source/geodesy/transform/geocentric_translation.d": "e9595fd7c06ce0df4c0589ba855f02393f453aeecbb5f45dfb940ffd9d699a41",
+    "source/geodesy/transform/helmert.d": "21badaf836a87cb9e7e5af36580b12146ab662bbca80f5da9fe20805c2900582",
+    "source/geodesy/transform/molodensky_badekas.d": "4e26dbfac74b15050769fd2781102737a190078d87949e8f30227d6b5c933e95"
+  },
+  "compilers": [
+    {
+      "compiler": "dmd-2.111.0",
+      "version": "DMD64 D Compiler v2.111.0\nCopyright (C) 1999-2025 by The D Language Foundation, All Rights Reserved written by Walter Bright\n"
+    },
+    {
+      "compiler": "dmd-2.112.1",
+      "version": "DMD64 D Compiler v2.112.1\nCopyright (C) 1999-2025 by The D Language Foundation, All Rights Reserved written by Walter Bright\n"
+    },
+    {
+      "compiler": "dmd-2.113.0",
+      "version": "DMD64 D Compiler v2.113.0\nCopyright (C) 1999-2026 by The D Language Foundation, All Rights Reserved written by Walter Bright\n"
+    },
+    {
+      "compiler": "ldc-1.41.0",
+      "version": "LDC - the LLVM D compiler (1.41.0):\n  based on DMD v2.111.0 and LLVM 20.1.5\n  built with LDC - the LLVM D compiler (1.41.0)\n  Default target: x86_64-unknown-linux-gnu\n  Host CPU: skylake\n  http://dlang.org - http://wiki.dlang.org/LDC\n\n\n  Registered Targets:\n    aarch64     - AArch64 (little endian)\n    aarch64_32  - AArch64 (little endian ILP32)\n    aarch64_be  - AArch64 (big endian)\n    amdgcn      - AMD GCN GPUs\n    arm         - ARM\n    arm64       - ARM64 (little endian)\n    arm64_32    - ARM64 (little endian ILP32)\n    armeb       - ARM (big endian)\n    avr         - Atmel AVR Microcontroller\n    bpf         - BPF (host endian)\n    bpfeb       - BPF (big endian)\n    bpfel       - BPF (little endian)\n    hexagon     - Hexagon\n    lanai       - Lanai\n    loongarch32 - 32-bit LoongArch\n    loongarch64 - 64-bit LoongArch\n    mips        - MIPS (32-bit big endian)\n    mips64      - MIPS (64-bit big endian)\n    mips64el    - MIPS (64-bit little endian)\n    mipsel      - MIPS (32-bit little endian)\n    msp430      - MSP430 [experimental]\n    nvptx       - NVIDIA PTX 32-bit\n    nvptx64     - NVIDIA PTX 64-bit\n    ppc32       - PowerPC 32\n    ppc32le     - PowerPC 32 LE\n    ppc64       - PowerPC 64\n    ppc64le     - PowerPC 64 LE\n    r600        - AMD GPUs HD2XXX-HD6XXX\n    riscv32     - 32-bit RISC-V\n    riscv64     - 64-bit RISC-V\n    sparc       - Sparc\n    sparcel     - Sparc LE\n    sparcv9     - Sparc V9\n    spirv       - SPIR-V Logical\n    spirv32     - SPIR-V 32-bit\n    spirv64     - SPIR-V 64-bit\n    systemz     - SystemZ\n    thumb       - Thumb\n    thumbeb     - Thumb (big endian)\n    ve          - VE\n    wasm32      - WebAssembly 32-bit\n    wasm64      - WebAssembly 64-bit\n    x86         - 32-bit X86: Pentium-Pro and above\n    x86-64      - 64-bit X86: EM64T and AMD64\n    xcore       - XCore\n    xtensa      - Xtensa 32\n"
+    },
+    {
+      "compiler": "ldc-1.42.0",
+      "version": "LDC - the LLVM D compiler (1.42.0):\n  based on DMD v2.112.1 and LLVM 21.1.8\n  built with LDC - the LLVM D compiler (1.42.0)\n  Default target: x86_64-unknown-linux-gnu\n  Host CPU: skylake\n  https://dlang.org - https://wiki.dlang.org/LDC\n\n\n  Registered Targets:\n    aarch64     - AArch64 (little endian)\n    aarch64_32  - AArch64 (little endian ILP32)\n    aarch64_be  - AArch64 (big endian)\n    amdgcn      - AMD GCN GPUs\n    arm         - ARM\n    arm64       - ARM64 (little endian)\n    arm64_32    - ARM64 (little endian ILP32)\n    armeb       - ARM (big endian)\n    avr         - Atmel AVR Microcontroller\n    bpf         - BPF (host endian)\n    bpfeb       - BPF (big endian)\n    bpfel       - BPF (little endian)\n    hexagon     - Hexagon\n    lanai       - Lanai\n    loongarch32 - 32-bit LoongArch\n    loongarch64 - 64-bit LoongArch\n    mips        - MIPS (32-bit big endian)\n    mips64      - MIPS (64-bit big endian)\n    mips64el    - MIPS (64-bit little endian)\n    mipsel      - MIPS (32-bit little endian)\n    msp430      - MSP430 [experimental]\n    nvptx       - NVIDIA PTX 32-bit\n    nvptx64     - NVIDIA PTX 64-bit\n    ppc32       - PowerPC 32\n    ppc32le     - PowerPC 32 LE\n    ppc64       - PowerPC 64\n    ppc64le     - PowerPC 64 LE\n    r600        - AMD GPUs HD2XXX-HD6XXX\n    riscv32     - 32-bit RISC-V\n    riscv64     - 64-bit RISC-V\n    sparc       - Sparc\n    sparcel     - Sparc LE\n    sparcv9     - Sparc V9\n    spirv       - SPIR-V Logical\n    spirv32     - SPIR-V 32-bit\n    spirv64     - SPIR-V 64-bit\n    systemz     - SystemZ\n    thumb       - Thumb\n    thumbeb     - Thumb (big endian)\n    ve          - VE\n    wasm32      - WebAssembly 32-bit\n    wasm64      - WebAssembly 64-bit\n    x86         - 32-bit X86: Pentium-Pro and above\n    x86-64      - 64-bit X86: EM64T and AMD64\n    xcore       - XCore\n    xtensa      - Xtensa 32\n"
+    },
+    {
+      "compiler": "ldc-1.43.0",
+      "version": "LDC - the LLVM D compiler (1.43.0):\n  based on DMD v2.113.0 and LLVM 22.1.8\n  built with LDC - the LLVM D compiler (1.43.0)\n  Default target: x86_64-unknown-linux-gnu\n  Host CPU: skylake\n  https://dlang.org - https://wiki.dlang.org/LDC\n\n\n  Registered Targets:\n    aarch64     - AArch64 (little endian)\n    aarch64_32  - AArch64 (little endian ILP32)\n    aarch64_be  - AArch64 (big endian)\n    amdgcn      - AMD GCN GPUs\n    arm         - ARM\n    arm64       - ARM64 (little endian)\n    arm64_32    - ARM64 (little endian ILP32)\n    armeb       - ARM (big endian)\n    avr         - Atmel AVR Microcontroller\n    bpf         - BPF (host endian)\n    bpfeb       - BPF (big endian)\n    bpfel       - BPF (little endian)\n    hexagon     - Hexagon\n    lanai       - Lanai\n    loongarch32 - 32-bit LoongArch\n    loongarch64 - 64-bit LoongArch\n    mips        - MIPS (32-bit big endian)\n    mips64      - MIPS (64-bit big endian)\n    mips64el    - MIPS (64-bit little endian)\n    mipsel      - MIPS (32-bit little endian)\n    msp430      - MSP430 [experimental]\n    nvptx       - NVIDIA PTX 32-bit\n    nvptx64     - NVIDIA PTX 64-bit\n    ppc32       - PowerPC 32\n    ppc32le     - PowerPC 32 LE\n    ppc64       - PowerPC 64\n    ppc64le     - PowerPC 64 LE\n    r600        - AMD GPUs HD2XXX-HD6XXX\n    riscv32     - 32-bit RISC-V\n    riscv32be   - 32-bit big endian RISC-V\n    riscv64     - 64-bit RISC-V\n    riscv64be   - 64-bit big endian RISC-V\n    sparc       - Sparc\n    sparcel     - Sparc LE\n    sparcv9     - Sparc V9\n    spirv       - SPIR-V Logical\n    spirv32     - SPIR-V 32-bit\n    spirv64     - SPIR-V 64-bit\n    systemz     - SystemZ\n    thumb       - Thumb\n    thumbeb     - Thumb (big endian)\n    ve          - VE\n    wasm32      - WebAssembly 32-bit\n    wasm64      - WebAssembly 64-bit\n    x86         - 32-bit X86: Pentium-Pro and above\n    x86-64      - 64-bit X86: EM64T and AMD64\n    xcore       - XCore\n    xtensa      - Xtensa 32\n"
+    }
+  ]
+}

@@ -1,6 +1,16 @@
 #!/usr/bin/env bash
 
+set -uo pipefail
+
 repo="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+matrix_dub="${DUB:-dub-dlang-baseline}"
+matrix_dub_version="$("$matrix_dub" --version)" || exit 2
+[[ "$matrix_dub_version" == *'DUB version 1.40.0,'* ]] || {
+    echo "Controlled comparison requires DUB 1.40.0: $matrix_dub_version" >&2
+    exit 2
+}
+echo "$matrix_dub_version"
+git -C "$repo" rev-parse HEAD
 
 compilers=(
     dmd-2.111.0
@@ -77,7 +87,7 @@ for compiler in "${compilers[@]}"; do
 
     grep -E         '^(PASS: forward corpus/output/report byte-identical|PASS: reverse corpus/output/report equivalent|RESULT: PM-G3A PASS)'         "$equivalence_log"         | sed 's/^/  /'         || true
 
-    run_logged         "$compiler"         "full repository dub test"         "$dub_log"         dub test         --compiler="$compiler"
+    run_logged         "$compiler"         "full repository dub test"         "$dub_log"         "$matrix_dub" test         --compiler="$compiler"
 
     grep -E         '[0-9]+ modules passed unittests|^All unit tests have been run successfully'         "$dub_log"         | tail -3         | sed 's/^/  /'         || true
 done
