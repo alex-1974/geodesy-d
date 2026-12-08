@@ -1,0 +1,6 @@
+             Generating test runner configuration 'geodesy-d-test-library' for 'library' (library).
+    Starting Performing "unittest" build using ldc-1.43.0 for x86_64.
+    Building geodesy-d ~master: building configuration [geodesy-d-test-library]
+     Linking geodesy-d-test-library
+     Running geodesy-d-test-library 
+39 modules passed unittests

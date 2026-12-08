@@ -1,0 +1,20 @@
+Public API positive contract (ldc-1.42.0)...
+Named-argument source compatibility (ldc-1.42.0)...
+Topocentric coordinate module contract (ldc-1.42.0)...
+Topocentric frame module contract (ldc-1.42.0)...
+PASS reject: GeocentricTranslation mutation
+PASS reject: package-internal finite helper
+PASS reject: package-internal EPSG 9602 working helper
+PASS reject: TopocentricCoordinate component mutation
+PASS reject: private unchecked TopocentricCoordinate factory
+PASS reject: TopocentricFrame ellipsoid mutation
+PASS reject: TopocentricFrame internal prepared state
+PASS reject: private unchecked Angle factory
+PASS reject: package-internal Angle helper
+PASS reject: package-internal ConformalProjectionFactors factory
+PASS reject: research-only TM forward factors
+PASS reject: research-only TM reverse factors
+PASS reject: Pseudo-Mercator WebMercator alias
+PASS reject: Pseudo-Mercator conformal factor surface
+PASS reject: Helmert7 without explicit convention
+PASS: public API contract

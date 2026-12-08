@@ -1,0 +1,15 @@
+=== DEBUG CONSUMER ===
+    Starting Performing "debug" build using dmd-2.111.0 for x86_64.
+    Building geodesy-d ~master: building configuration [library]
+    Building geodesy-d-release-consumer ~master: building configuration [application]
+     Linking geodesy-d-release-consumer
+     Running geodesy-d-release-consumer 
+release consumer PASS: distance=144613 perimeter=462361 area=-1.02171e+10
+=== RELEASE CONSUMER ===
+    Starting Performing "release" build using dmd-2.111.0 for x86_64.
+    Building geodesy-d ~master: building configuration [library]
+    Building geodesy-d-release-consumer ~master: building configuration [application]
+     Linking geodesy-d-release-consumer
+     Running geodesy-d-release-consumer 
+release consumer PASS: distance=144613 perimeter=462361 area=-1.02171e+10
+RESULT: EXTERNAL RELEASE CONSUMER PASS

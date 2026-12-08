@@ -43,6 +43,7 @@ jobs:
         uses: dlang-community/setup-dlang@v2
         with:
           compiler: ${{ matrix.compiler }}
+          dub: '1.40.0'
 
       - name: Compiler versions
         shell: bash
@@ -53,11 +54,11 @@ jobs:
 
       - name: Unit tests
         shell: bash
-        run: dub test --force
+        run: dub test --compiler="$DC" --force
 
       - name: Release build
         shell: bash
-        run: dub build --build=release --force
+        run: dub build --compiler="$DC" --build=release --force
 
       - name: Public API contract
         shell: bash
